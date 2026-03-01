@@ -1,0 +1,348 @@
+/* Professional High-Density UI */
+.deduplicator-view-container {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Settings: Rule Cards */
+.deduplicator-title-h1 {
+    color: var(--text-accent);
+    margin-bottom: 8px;
+    font-size: 1.8em;
+}
+
+.deduplicator-github-link {
+    color: var(--text-accent);
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.deduplicator-github-link:hover {
+    color: var(--text-accent-hover);
+}
+
+.deduplicator-rules-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.deduplicator-rule-card {
+    background-color: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.deduplicator-rule-card.predetermined {
+    background-color: var(--background-primary-alt);
+    border-left: 4px solid var(--interactive-accent);
+}
+
+.rule-name-text {
+    font-weight: bold;
+    color: var(--text-normal);
+}
+
+.rule-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rule-name-input {
+    flex-grow: 1;
+    font-weight: bold;
+    border: none !important;
+    background: transparent !important;
+    font-size: 1.1em;
+}
+
+.rule-card-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rule-card-body {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 8px;
+}
+
+.rule-regex-input,
+.rule-replace-input {
+    font-family: var(--font-monospace);
+    font-size: 0.85em;
+    width: 100%;
+}
+
+/* Existing view styles... */
+.deduplicator-control-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    background-color: var(--background-secondary);
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid var(--background-modifier-border);
+}
+
+.deduplicator-action-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.deduplicator-action-bar progress {
+    height: 4px;
+    flex-grow: 1;
+    border-radius: 2px;
+    border: none;
+    background: var(--background-modifier-border);
+}
+
+.deduplicator-action-bar progress::-webkit-progress-value {
+    background: var(--interactive-accent);
+}
+
+.deduplicator-batch-actions {
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    background-color: var(--background-secondary-alt);
+    border-bottom: 2px solid var(--interactive-accent);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.deduplicator-results-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8em;
+}
+
+.deduplicator-results-table th {
+    text-align: left;
+    padding: 4px 8px;
+    border-bottom: 2px solid var(--background-modifier-border);
+    color: var(--text-faint);
+    text-transform: uppercase;
+    font-size: 0.8em;
+}
+
+.deduplicator-results-table th.sortable {
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.deduplicator-results-table th.sorted {
+    color: var(--text-accent);
+    font-weight: bold;
+}
+
+.deduplicator-results-table td {
+    padding: 2px 8px;
+    border-bottom: 1px solid var(--background-modifier-border-soft);
+}
+
+.deduplicator-file-row.is-merge-target {
+    background-color: var(--background-modifier-success-soft) !important;
+    border-left: 2px solid var(--text-success);
+}
+
+.deduplicator-group-header {
+    background-color: var(--background-primary-alt);
+    color: var(--text-accent);
+    font-weight: 700;
+}
+
+.deduplicator-group-header td {
+    padding: 6px 8px !important;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.deduplicator-file-row:hover {
+    background: var(--background-modifier-hover);
+}
+
+.deduplicator-file-path {
+    font-size: 0.9em;
+    color: var(--text-muted);
+    font-family: var(--font-monospace);
+    opacity: 0.8;
+}
+
+.deduplicator-file-meta {
+    font-size: 0.85em;
+    color: var(--text-faint);
+}
+
+.deduplicator-summary.success {
+    margin: 4px 0;
+    color: var(--text-success);
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+/* Subsection titles styling */
+.deduplicator-section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.section-title-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.flex-spacer {
+    flex-grow: 1;
+}
+
+.deduplicator-subsection-title {
+    font-size: 0.8em !important;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-accent);
+    margin: 0 !important;
+    font-weight: 700;
+}
+
+.section-info-icon-prominent {
+    color: var(--text-accent);
+    cursor: help;
+    font-size: 1.1em;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.section-info-icon-prominent:hover {
+    opacity: 1;
+}
+
+.rule-add-inline-btn {
+    padding: 2px 10px !important;
+    height: 24px !important;
+    font-weight: bold;
+    background: var(--interactive-accent) !important;
+    color: white !important;
+    border-radius: 4px;
+    font-size: 16px !important;
+    border: none !important;
+}
+
+/* Single Line Rule Cards */
+.deduplicator-rule-card.single-line {
+    padding: 4px 8px;
+    margin: 4px 0;
+}
+
+.rule-single-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.rule-toggle-compact {
+    margin: 0;
+    cursor: pointer;
+}
+
+.rule-regex-input-compact {
+    flex: 2;
+    height: 28px !important;
+    font-family: var(--font-monospace);
+    font-size: 0.9em;
+}
+
+.rule-replace-input-compact {
+    flex: 1;
+    height: 28px !important;
+    font-family: var(--font-monospace);
+    font-size: 0.9em;
+}
+
+.rule-name-text-compact {
+    font-size: 0.9em;
+    font-weight: 500;
+    color: var(--text-normal);
+}
+
+.compact-trash {
+    opacity: 0.5;
+    padding: 4px;
+}
+
+.compact-trash:hover {
+    opacity: 1;
+    color: var(--text-error);
+}
+
+/* Presets Styling */
+.presets-header {
+    border-bottom: 2px solid var(--background-modifier-border);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+.presets-header h2 {
+    margin: 0 !important;
+}
+
+.deduplicator-presets-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.preset-item-card {
+    display: flex;
+    align-items: center;
+    background-color: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+    padding: 6px 12px;
+    gap: 12px;
+}
+
+.preset-item-card:hover {
+    border-color: var(--interactive-accent);
+}
+
+.preset-name-input {
+    flex-grow: 1;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-weight: 500;
+}
+
+.preset-name-input:focus {
+    background: var(--background-primary) !important;
+    border-radius: 4px !important;
+}
+
+.preset-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trash-icon:hover {
+    color: var(--text-error);
+}

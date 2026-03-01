@@ -1,0 +1,25 @@
+
+# --- TEMP FILES ---
+.tmp/
+
+# --- PROJECT SPECIFIC ---
+# development files renamed to .pre
+.pre/
+
+# --- DEPENDENCIES ---
+node_modules/
+
+# --- LOGS ---
+*.log
+
+# --- SYSTEM FILES ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / EDITORS ---
+.vscode/
+.idea/
+*.iml
+
+
+

@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-deduplicator-plugin",
+	"name": "Deduplicator Plugin",
+	"version": "0.1.0",
+	"minAppVersion": "0.15.0",
+	"description": "Find and manage duplicate files or notes in your Obsidian vault.",
+	"author": "hpchavaz",
+	"authorUrl": "https://github.com/hpchavaz",
+	"isDesktopOnly": false
+}

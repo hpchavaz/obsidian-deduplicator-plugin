@@ -1,0 +1,48 @@
+{
+  "criterion": "name",
+  "targetFolder": "",
+  "ignoredProperties": "created, modified",
+  "autoCleanNames": true,
+  "patterns": [
+    {
+      "id": "1",
+      "name": "Remove (1), (2) suffixes",
+      "pattern": "^autre\\s+",
+      "enabled": true
+    },
+    {
+      "id": "2",
+      "name": "Remove \"copy\" suffix",
+      "pattern": "\\s+copy$",
+      "enabled": true
+    },
+    {
+      "id": "1772315678777",
+      "name": "New Custom Rule",
+      "pattern": "^",
+      "replacement": "",
+      "enabled": true,
+      "type": "prefix",
+      "isPredetermined": false
+    },
+    {
+      "id": "1772315684425",
+      "name": "New Custom Rule",
+      "pattern": "$",
+      "replacement": "",
+      "enabled": true,
+      "type": "suffix",
+      "isPredetermined": false
+    },
+    {
+      "id": "1772315691585",
+      "name": "New Custom Rule",
+      "pattern": "",
+      "replacement": "",
+      "enabled": true,
+      "type": "complex",
+      "isPredetermined": false
+    }
+  ],
+  "presets": []
+}
